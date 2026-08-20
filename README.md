@@ -9,3 +9,9 @@
 ```bash
 dsh plugin add github:uckkk/dsh-mood-log
 ```
+
+## 安装
+
+```bash
+dsh plugin add github:uckkk/dsh-mood-log
+```
