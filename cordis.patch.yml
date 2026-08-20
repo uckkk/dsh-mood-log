@@ -1,0 +1,3 @@
+- insert:
+    - id: mood-log
+      name: 'dsh-mood-log'
